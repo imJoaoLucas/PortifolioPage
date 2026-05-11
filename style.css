@@ -60,6 +60,16 @@ footer p {
   font-size: 11px;
 }
 
+/* 7 - Use the focus pseudo class to format valid and invalid selected boxes */
+input#email:focus:invalid {
+  background: rgb(255, 100, 100);
+}
+
+input#email:focus:valid {
+  background: rgb(100, 255, 100);
+}
+  
+
 .logo {
   color: white;
   display: block;
@@ -97,6 +107,13 @@ footer p {
   text-decoration: none;
   text-transform: uppercase;  
   margin-bottom: 20px;      
+}
+
+.form {
+  font-family: 'Roboto', sans-serif;
+  font-size:16px;
+  font-weight: 300;
+  text-align: center;
 }
 
 .supporting .col {

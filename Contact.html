@@ -28,16 +28,133 @@
     <main>
       <div class="jumbotron">
         <div class="container">  
-          <h1>NOT IMPLEMENTED YET...</h1>
+          <h1>TUTORIAL 7, 9 WEB FORMS AND JAVASCRIPT</h1>
+		  <h2 id="date"></h2>
+		  <br>
+		  <h2 id="countdown"></h2>
         </div>
       </div>
     </main>
+	
+	<section class="form">
+		<form action="#" id="form">
+			<!-- 7 - Text form -->
+			<!-- 7 - Field as requirement -->
+			<label for="text">What's your name?</label>
+			<input id="text" type="text" name="user-name" required>
+			<br>
+			
+			<!-- 7 - Datetime form -->
+			<label for="datetime">What's the date-time right now?</label>
+			<input id="datetime" type="datetime-local" name="currenttime">
+			<br>
+			
+			<!-- 7 - Radio Button form -->
+			<p>Do you live in North Carolina?</p>
+			<input type="radio" id="yes" name="location" value="Yes">
+			<label for="yes">Yes</label>
+			<input type="radio" id="no" name="location" value="No">
+			<label for="no">No</label>
+			<br>
+			
+			<!-- 7 - Spinner -->
+			<label for="spinner">Circle area calculator; provide a radius.</label>
+			<input type="number" id="spinner" name="circle" step="1" min="0" max="24" value="0">
+			<br>
+			
+			<!-- 7 - Slider form -->
+			<label for="slider">How would you rate this form?</label>
+			<br>
+			<span>Bad</span>
+			<input type="range" id="slider" name="rate" min="0" max="5" step="0.5">
+			<span>Excelent</span>
+			<br>
+			
+			<!-- 7 - Checkbox form -->
+			<p>Select a random number - for no reason.</p>
+			<label for="1">1</label>
+			<input id="1" name="random-number" type="checkbox" value="1">
+			<br>
+			<label for="2">2</label>
+			<input id="2" name="random-number" type="checkbox" value="2">
+			<br>
+			<label for="3">3</label>
+			<input id="3" name="random-number" type="checkbox" value="3">
+			<br>
+			<label for="4">4</label>
+			<input id="4" name="random-number" type="checkbox" value="4">
+			<br>
+			<label for="5">5</label>
+			<input id="5" name="random-number" type="checkbox" value="5">
+			<br>
+			<label for="6">6</label>
+			<input id="6" name="random-number" type="checkbox" value="6">
+			<br>
+			<label for="7">7</label>
+			<input id="7" name="random-number" type="checkbox" value="7">
+			<br>
+			<label for="8">8</label>
+			<input id="8" name="random-number" type="checkbox" value="8">
+			<br>
+			<label for="9">9</label>
+			<input id="9" name="random-number" type="checkbox" value="9">
+			<br>
+			
+			<!-- 7 - Selection List form -->
+			<label for="favorite-day">Select your favorite week-day</label>
+			<select id="favorite-day" name="favorite-day">
+			  <option value="sunday">Sunday</option>
+			  <option value="monday">Monday</option>
+			  <option value="tuesday">Tuesday</option>
+			  <option value="wednesday">Wednesday</option>
+			  <option value="thursday">Thursday</option>
+			  <option value="friday">Friday</option>
+			  <option value="saturday">Saturday</option>
+			</select>
+			<br>
+			
+			<!-- 7 - Text Area form -->
+			<label for="comments">Leave your comment about this page:</label>
+			<br>
+			<textarea id="comments" name="comments" rows="6" cols="50"></textarea>
+			<br>
+			
+			<!-- 7 - Mobile keyboard input -->
+			<!-- 7 - Validate Data input -->
+			<!-- 7 - Use the focus pseudo class to format valid and invalid selected boxes -->
+			<label for="email">Leave your best email for contact (all lowercase):</label>
+			<input id="email" type="email" name="userEmail" placeholder="Email" required pattern="[a-z0-9]{6-22}">
+			<br>
+			
+			<!-- 7 - DataList input -->
+			<label id="data-list">What city do you live?</label>
+			<input type="text" list="city" name="city-selected">
+			
+			<datalist id="city">
+			  <option value="Charlotte"></option>
+			  <option value="Monroe"></option>
+			  <option value="Matheus"></option>
+			  <option value="Fort Mill"></option>
+			  <option value="Harrisburg"></option>
+			  <option value="Huntersville"></option>
+			  <option value="Mt Holly"></option>
+			  <option value="Belmont"></option>
+			</datalist>
+			<br>
+			
+			<!-- 7 - Buttons -->
+			<input type="reset" id="reset" value="RESET INPUT">
+			<input type="submit" value="SUBMIT">
+			
+		</form>
+	</section>
 
     <footer>
       <div class="container">
         <p>&copy; 2026 João — All Rights Reserved</p>
       </div>
     </footer>
-    
+    <script src="Clock.js"></script>
+	<script src="Alert.js"></script>
   </body>
 </html>
